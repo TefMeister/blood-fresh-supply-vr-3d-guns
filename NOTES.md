@@ -63,3 +63,7 @@ left and right hands).
   simulator's window is in the same process and takes the keys too (it moved the simulated head).
 - Size: napalm launcher and tesla cannon are about 1 million visible voxels a state (3.5 MB each), the shotgun and
   tommy gun about 0.5 million. Frame rate with those in hand is for the headset test.
+
+### Tefa in the headset, 2026-11-28
+- *"Blood works well! awesome."* `[verified-live 2026-11-28, n=1, Tefa's word]`. No detail yet on size, which way up,
+  the moving parts or the frame rate per weapon; those stay asked.
