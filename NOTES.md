@@ -67,3 +67,11 @@ left and right hands).
 ### Tefa in the headset, 2026-11-28
 - *"Blood works well! awesome."* `[verified-live 2026-11-28, n=1, Tefa's word]`. No detail yet on size, which way up,
   the moving parts or the frame rate per weapon; those stay asked.
+
+### Tefa's decision, 2026-11-28: the off-hand items
+Tefa: *"the ice pick is to be used with the voodoo doll, zippo with the spray can."* So the voodoo doll is stabbed
+with the ice pick (not a pin), and the spray can is lit with a zippo, as Blood's own pictures do with the off hand.
+- No zippo Meshy file in the folder yet (2026-11-28).
+- To find out next: RazeXR draws one voxel, in the weapon hand. The ice pick and the zippo belong in the OTHER hand,
+  so either RazeXR can show an off-hand model (not seen in vr_weapons.cpp so far `[inferred-static]`), or our own
+  RazeXR build adds one (its source is GPL-2.0). Not started; Tefa: continue tomorrow.
