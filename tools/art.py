@@ -1,4 +1,4 @@
-"""Blood's pictures (Build ART tiles) to PNG, for reading what each weapon frame shows (Build PC, 2026-11-28).
+"""Blood's pictures (Build ART tiles) to PNG, for reading what each weapon frame shows (2026-11-28).
     python art.py <Blood folder> <out.png> 2629 3157-3166 ...     a labelled sheet of those tiles
 ART: version, numtiles, first, last; sizex[], sizey[] (shorts), picanm[] (ints), then each tile column by column.
 The palette is BLOOD.PAL in BLOOD.RFF (6-bit RGB); index 255 is see-through."""

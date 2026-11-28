@@ -1,4 +1,4 @@
-"""First look at Tefa's Blood Meshy files (Build PC, 2026-11-28): size along each axis and three plain views each.
+"""First look at Tefa's Blood Meshy files (2026-11-28): size along each axis and three plain views each.
     blender -b --factory-startup --python glb_look.py -- <folder> <out folder>
 Pictures: <name>_<view>.png, looking down -Y (front), -X (side), -Z (top), lit flat, the Meshy texture as is."""
 import glob

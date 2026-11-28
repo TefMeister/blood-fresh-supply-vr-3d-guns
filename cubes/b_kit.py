@@ -1,4 +1,4 @@
-"""Blood: Fresh Supply's Meshy weapons in the cube look, for RazeXR PCVR's voxel weapons (Build PC, 2026-11-28).
+"""Blood: Fresh Supply's Meshy weapons in the cube look, for RazeXR PCVR's voxel weapons (2026-11-28).
 Runs in Blender inside a forge design (blender-cubekit forge_make.py), on top of the Ashes Meshy set's kit
 (ashes-2063-weapons/sprite3d m2_kit.py, meshy_kit.py): the same mixed cubes, continuous scratches and bored barrels.
 

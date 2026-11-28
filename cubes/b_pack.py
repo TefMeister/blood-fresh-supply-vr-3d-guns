@@ -1,4 +1,4 @@
-r"""Packs the cube weapons for RazeXR PCVR's Blood (Build PC, 2026-11-28):
+r"""Packs the cube weapons for RazeXR PCVR's Blood (2026-11-28):
     python b_pack.py <design short name> [...]
 Writes _work/pk3/blood_cube_weapons.pk3 and copies it to the RazeXR folder's assets\. It holds EVERY Blood hand weapon,
 so the launcher loads it in place of RazeXR's own vrweapons.pk3:

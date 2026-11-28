@@ -1,4 +1,4 @@
-"""Blood's archives and Build voxels (KVX), read and written (Build PC, 2026-11-28).
+"""Blood's archives and Build voxels (KVX), read and written (2026-11-28).
     python kvx.py list <BLOOD.RFF>                 every voxel in the archive with its size
     python kvx.py dump <BLOOD.RFF> <NAME.KVX>      one voxel's size, pivot and filled extent
 RFF reading follows RazeXR-PCVR's tools/build-vrweapons.ps1 (GPL-2.0, GameOrDie007); KVX is Ken Silverman's format as

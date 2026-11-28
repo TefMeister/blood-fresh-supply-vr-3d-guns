@@ -1,5 +1,5 @@
 r"""Writes the Blood cube-weapons test launcher into the RazeXR PCVR folder and a shortcut to it on the desktop, in
-"doom and ashes stuff\blood tests" (as every Ashes test launcher has one in "ashes tests") (Build PC, 2026-11-28).
+"doom and ashes stuff\blood tests" (as every Ashes test launcher has one in "ashes tests") (2026-11-28).
     python b_launch.py
 The launcher starts RazeXR PCVR on the Blood data copied out of Fresh Supply (games\blood), with
 blood_cube_weapons.pk3 in place of RazeXR's own vrweapons.pk3 (b_pack.py: every Blood hand weapon, ours where Tefa

@@ -1,4 +1,4 @@
-"""Blood's weapon animations (QAV), read from BLOOD.RFF (Build PC, 2026-11-28).
+"""Blood's weapon animations (QAV), read from BLOOD.RFF (2026-11-28).
     python qav.py <BLOOD.RFF> SHOTF1 SHOTL1 ...     every frame's tiles, layer by layer
     python qav.py <BLOOD.RFF> --weapon shotgun       every QAV of that weapon
 Layout as Raze's getQAV (source/games/blood/src/qav.cpp): 8 bytes, nFrames, ticksPerFrame, duration, x, y, nSprite,

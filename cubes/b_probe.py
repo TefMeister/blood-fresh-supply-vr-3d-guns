@@ -1,4 +1,4 @@
-"""Measure a Blood Meshy weapon before designing it, in the design's own (squeezed) axes (Build PC, 2026-11-28):
+"""Measure a Blood Meshy weapon before designing it, in the design's own (squeezed) axes (2026-11-28):
     blender -b --factory-startup --python b_probe.py -- <glb name> <length m> <tilt deg> <turn axis:deg|-> side|x:<x>,...
 side: the outline seen from the side, x along, z down the rows ('#' inside at any y), every 2nd main cube.
 x:..: cross-sections, y from the gun's right on the left."""

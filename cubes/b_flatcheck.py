@@ -1,4 +1,4 @@
-r"""Flat load check of the Blood cube weapons (Build PC, 2026-11-28). Ask Tefa before running it: it starts the game.
+r"""Flat load check of the Blood cube weapons (2026-11-28). Ask Tefa before running it: it starts the game.
     python b_flatcheck.py
 Starts RazeXR PCVR flat and windowed (-novr, 1280x720) with the launcher's own arguments, waits in the first level,
 prints RazeXR's weapon table (console `vrweapons`: each Blood weapon's tile, "model yes/no", "placement yes/no"),
