@@ -1,5 +1,4 @@
-"""Turns a built Blood cube weapon into RazeXR voxels, one per animation state, plus side-view pictures (Build PC,
-2026-11-28). Plain Python (numpy, Pillow); reads _work/cells/<NAME>.json.gz that b_kit.load wrote in Blender.
+"""Turns a built Blood cube weapon into RazeXR voxels, one per animation state, plus side-view pictures (2026-11-28). Plain Python (numpy, Pillow); reads _work/cells/<NAME>.json.gz that b_kit.load wrote in Blender.
     python b_vox.py <design short name> [...]       e.g. double_barrel
 Writes _work/vox/<weapon>_<state>.kvx and _work/pictures/<NAME>_<state>.png.
 

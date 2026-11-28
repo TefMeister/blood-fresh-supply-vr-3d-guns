@@ -1,5 +1,4 @@
-r"""Starts Blood with the cube weapons on the OpenXR Simulator, for pictures with nobody in the headset (Build PC,
-2026-11-28). Tefa okayed launches for this job ("run when you need to").
+r"""Starts Blood with the cube weapons on the OpenXR Simulator, for pictures with nobody in the headset (2026-11-28). Tefa okayed launches for this job ("run when you need to").
     python b_simrun.py start <slot>      e.g. 3 for the shotgun; prints the process id
     python b_simrun.py stop              closes it with a window close
 The simulator is chosen for this one process (XR_RUNTIME_JSON), never machine-wide. vr_weapon_debug pins the held

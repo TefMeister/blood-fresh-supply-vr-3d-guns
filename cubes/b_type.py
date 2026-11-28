@@ -1,5 +1,4 @@
-r"""Types console lines into the running Blood (RazeXR) window, found by the sim run's process id (Build PC,
-2026-11-28). The window is brought forward for the typing only.
+r"""Types console lines into the running Blood (RazeXR) window, found by the sim run's process id (2026-11-28). The window is brought forward for the typing only.
     python b_type.py "map e1m1" "give weapons" ...       (the console must already be open; `--toggle` opens it first)
 """
 import ctypes
