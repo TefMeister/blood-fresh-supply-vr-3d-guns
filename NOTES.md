@@ -71,7 +71,8 @@ left and right hands).
 ### Tefa's decision, 2026-11-28: the off-hand items
 Tefa: *"the ice pick is to be used with the voodoo doll, zippo with the spray can."* So the voodoo doll is stabbed
 with the ice pick (not a pin), and the spray can is lit with a zippo, as Blood's own pictures do with the off hand.
-- No zippo Meshy file in the folder yet (2026-11-28).
+- The zippo came in the same night as two Meshy files, "zippo closed" and "zippo open" (lid shut / open): the lid is its
+  moving part.
 - To find out next: RazeXR draws one voxel, in the weapon hand. The ice pick and the zippo belong in the OTHER hand,
   so either RazeXR can show an off-hand model (not seen in vr_weapons.cpp so far `[inferred-static]`), or our own
   RazeXR build adds one (its source is GPL-2.0). Not started; Tefa: continue tomorrow.
